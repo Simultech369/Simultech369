@@ -14,7 +14,7 @@
 
 Independent systems builder working on **fail-closed AI agent infrastructure**, **deterministic EVM & smart-contract security**, and **public-interest transparency ledgers**.
 
-Most of my work follows one rule: every claim an agent, verifier, or financial pipeline makes should be backed by a reproducible test, a deterministic check, or a signed receipt — never vibes.
+Most of my work follows one rule: every claim an agent, verifier, or financial pipeline makes should be backed by a reproducible test, a deterministic check, or a signed receipt.
 
 ---
 
