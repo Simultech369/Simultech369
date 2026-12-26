@@ -1,24 +1,59 @@
-# Simultech369
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Simultech369 — Verifiable AI Guardrails, EVM Security & Local-First Systems" src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-I build evidence-heavy fixes for open-source systems: correctness bugs, verifier performance, type safety, and security boundaries.
+<p align="left">
+  <a href="https://rapidapi.com/JoshDuncan-3Tl1QLZ2t/api/ai-shield-gateway"><img src="https://img.shields.io/badge/RapidAPI-AI_Shield_Gateway-0055DA?style=flat&logo=rapidapi&logoColor=white" alt="RapidAPI Live Listing"></a>
+  <a href="https://ai-shield-gateway-7zlt.onrender.com"><img src="https://img.shields.io/badge/Base_x402-Live_Mainnet-10b981?style=flat" alt="Base Mainnet x402"></a>
+  <a href="https://dev.to/simultech369/"><img src="https://img.shields.io/badge/Dev.to-Writing-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="Dev.to"></a>
+  <a href="https://x.com/Simul_J"><img src="https://img.shields.io/badge/X-@Simul__J-111827?style=flat&logo=x&logoColor=white" alt="X @Simul_J"></a>
+  <img src="https://img.shields.io/badge/Base_Builder_Code-bc__uq3zsflx-0052FF?style=flat" alt="ERC-8021 Base Builder Code">
+</p>
 
-Current focus:
+Independent systems builder working on **fail-closed AI agent infrastructure**, **deterministic EVM & smart-contract security**, and **public-interest transparency ledgers**.
 
-- Numerical kernels and verification performance
-- Local-first agent runtimes and tool safety
-- Healthcare transparency tooling
-- Small pull requests with reproducible tests
+Most of my work follows one rule: every claim an agent, verifier, or financial pipeline makes should be backed by a reproducible test, a deterministic check, or a signed receipt — never vibes.
 
-Recent contribution themes:
+---
 
-- Reduced proof verification allocations in Rust verification code
-- Tightened TypeScript type-level validation around invalid query shapes
-- Fixed documentation and integration mismatches that break developer setup paths
-- Investigated numerical edge cases with explicit reproduction notes and validation data
+### Flagship Projects
 
-How I try to contribute:
+| Project | What it does | Status |
+| :--- | :--- | :--- |
+| **[`ai-shield-gateway`](https://github.com/Simultech369/ai-shield-gateway)** | Zero-leak AES-256-GCM PII proxy, SSRF-hardened web-to-markdown extractor, linear-time Solidity linter, RAG citation verifier, and fail-closed EVM USDC/cbBTC deposit verifier. | **Live** · [RapidAPI](https://rapidapi.com/JoshDuncan-3Tl1QLZ2t/api/ai-shield-gateway) & [Base x402](https://ai-shield-gateway-7zlt.onrender.com) |
+| **[`Pharmacy-Fiduciary-Commons`](https://github.com/Simultech369/Pharmacy-Fiduciary-Commons)** | Fiduciary commons prototype for voluntary pharmaceutical rebate pass-through accounting, Merkle claim proofs, omission threat modeling, and patient-governed funds. | **Prototype** · Unaudited (testnet/local) |
+| **[`Dizzy-the-Polymath`](https://github.com/Simultech369/Dizzy-the-Polymath)** | Bounded local-first assistant runtime focused on continuity, explicit approval states, local model-weight pinning, and legible governance. | **Active** · Local-first runtime |
+| **[`CouncilEngine`](https://github.com/Simultech369/CouncilEngine)** | Offline deterministic verification helper: AST/policy auditing, multi-agent review routing, typed receipts, and human-approval promotion gates. | **Active** · Zero-egress verifier |
 
-- Keep changes narrowly scoped
-- Include the exact validation command or evidence used
-- Prefer maintainers' existing patterns over new abstractions
-- Respond to review with concrete diffs, not noise
+---
+
+### How the Stack Connects
+
+```mermaid
+flowchart LR
+    A["External Agents / Apps"] -->|RapidAPI or x402 USDC| B["AI Shield Gateway<br/>(PII Proxy · Deposit &amp; Contract Guard)"]
+    H["Human Operator"] <--> C["Dizzy-the-Polymath<br/>(Local Router &amp; Approval Inbox)"]
+    C <-->|Typed Receipts &amp; HITL Tokens| D["CouncilEngine<br/>(Offline AST / Policy Verifier)"]
+    D -.->|Domain Verification| E["Pharmacy-Fiduciary-Commons<br/>(Rebate Accounting &amp; Merkle Proofs)"]
+```
+
+---
+
+### Selected Upstream Open-Source Work
+
+- **[`tenstorrent/tt-metal#65659`](https://github.com/tenstorrent/tt-metal/pull/65659)** — Discrete residual correction in Wormhole B0 & Blackhole SFPU kernels for `ttnn.rdiv` floor/trunc numerical accuracy *(open)*
+- **[`BasedHardware/omi#20045`](https://github.com/BasedHardware/omi/pull/20045)** — Safe deserialization guards for app reviews and personas to prevent production HTTP 500s *(approved)*
+- **[`supabase/supabase#48830`](https://github.com/supabase/supabase/pull/48830)** — Fixed Studio Flask ConnectSheet environment variable mismatch *(merged)*
+- **[`nirium-protocol/nirium#80`](https://github.com/nirium-protocol/nirium/pull/80)** — GitHub Action for automated audit CID verification *(merged)*
+- **[`qtop/qtop`](https://github.com/qtop/qtop)** — Native Windows 11 portability testing, demo/Slurm regression capture, and interactive key verification for CERN's HPC queue monitor
+
+---
+
+### How I Work
+
+- **Fail closed by default** — missing checks, malformed inputs, or ambiguous state halt instead of guessing.
+- **Evidence over noise** — narrow diffs, explicit reproduction commands, and tamper-evident receipts.
+- **Honest boundaries** — clearly separate live production code from unaudited prototypes and synthetic fixtures.
+- **Respect maintainers' conventions** — adapt to the codebase's patterns instead of inventing unnecessary abstractions.
