@@ -7,6 +7,7 @@
 <p align="left">
   <a href="https://rapidapi.com/JoshDuncan-3Tl1QLZ2t/api/ai-shield-gateway"><img src="https://img.shields.io/badge/RapidAPI-AI_Shield_Gateway-0055DA?style=flat&logo=rapidapi&logoColor=white" alt="RapidAPI Live Listing"></a>
   <a href="https://ai-shield-gateway-7zlt.onrender.com"><img src="https://img.shields.io/badge/Base_x402-Live_Mainnet-10b981?style=flat" alt="Base Mainnet x402"></a>
+  <a href="https://www.npmjs.com/package/@simultech369/dizzy-control-plane"><img src="https://img.shields.io/badge/npm-dizzy--control--plane_0.2.0-CB3837?style=flat&logo=npm&logoColor=white" alt="npm dizzy-control-plane"></a>
   <a href="https://dev.to/simultech369/"><img src="https://img.shields.io/badge/Dev.to-Writing-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="Dev.to"></a>
   <a href="https://x.com/Simul_J"><img src="https://img.shields.io/badge/X-@Simul__J-111827?style=flat&logo=x&logoColor=white" alt="X @Simul_J"></a>
   <img src="https://img.shields.io/badge/Base_Builder_Code-bc__uq3zsflx-0052FF?style=flat" alt="ERC-8021 Base Builder Code">
@@ -22,10 +23,10 @@ Most of my work follows one rule: every claim an agent, verifier, or financial p
 
 | Project | What it does | Status |
 | :--- | :--- | :--- |
-| **[`ai-shield-gateway`](https://github.com/Simultech369/ai-shield-gateway)** | Zero-leak AES-256-GCM PII proxy, SSRF-hardened web-to-markdown extractor, linear-time Solidity linter, RAG citation verifier, and fail-closed EVM USDC/cbBTC deposit verifier. | **Live** · [RapidAPI](https://rapidapi.com/JoshDuncan-3Tl1QLZ2t/api/ai-shield-gateway) & [Base x402](https://ai-shield-gateway-7zlt.onrender.com) |
-| **[`Pharmacy-Fiduciary-Commons`](https://github.com/Simultech369/Pharmacy-Fiduciary-Commons)** | Fiduciary commons prototype for voluntary pharmaceutical rebate pass-through accounting, Merkle claim proofs, omission threat modeling, and patient-governed funds. | **Prototype** · Unaudited (testnet/local) |
-| **[`Dizzy-the-Polymath`](https://github.com/Simultech369/Dizzy-the-Polymath)** | Bounded local-first assistant runtime focused on continuity, explicit approval states, local model-weight pinning, and legible governance. | **Active** · Local-first runtime |
+| **[`ai-shield-gateway`](https://github.com/Simultech369/ai-shield-gateway)** | Zero-leak AES-256-GCM PII proxy, SSRF-hardened web-to-markdown extractor, linear-time Solidity linter, RAG citation verifier, fail-closed EVM USDC/cbBTC deposit verifier, and Layer 2 rehearsal/99%-drain circuit breaker (`/v1/verify-treasury-flow`). | **Live (`v1.3.0`)** · [RapidAPI](https://rapidapi.com/JoshDuncan-3Tl1QLZ2t/api/ai-shield-gateway), [Base x402](https://ai-shield-gateway-7zlt.onrender.com) & [Antseed npm](https://www.npmjs.com/package/@simultech369/antseed-provider-ai-shield) |
+| **[`Dizzy-the-Polymath`](https://github.com/Simultech369/Dizzy-the-Polymath)** | Local-first AI control plane + zero-dependency [`@simultech369/dizzy-control-plane@0.2.0`](https://www.npmjs.com/package/@simultech369/dizzy-control-plane) x402 v2 client payment guard (EIP-3009 + Permit2, `resource.url` & redirect guard, `x402Client` hooks, `CostKillSwitch`, `RunawayExecutionWatchdog`, `viem`/AgentKit/LangChain wrappers). | **Active** · [npm `0.2.0`](https://www.npmjs.com/package/@simultech369/dizzy-control-plane) |
 | **[`CouncilEngine`](https://github.com/Simultech369/CouncilEngine)** | Offline deterministic verification helper: AST/policy auditing, multi-agent review routing, typed receipts, and human-approval promotion gates. | **Active** · Zero-egress verifier |
+| **[`Pharmacy-Fiduciary-Commons`](https://github.com/Simultech369/Pharmacy-Fiduciary-Commons)** | Fiduciary commons prototype for voluntary pharmaceutical rebate pass-through accounting, Merkle claim proofs, omission threat modeling, and patient-governed funds. | **Prototype** · Unaudited (testnet/local) |
 
 ---
 
@@ -33,7 +34,7 @@ Most of my work follows one rule: every claim an agent, verifier, or financial p
 
 ```mermaid
 flowchart LR
-    A["External Agents / Apps"] -->|RapidAPI or x402 USDC| B["AI Shield Gateway<br/>(PII Proxy · Deposit &amp; Contract Guard)"]
+    A["External Agents / Apps"] -->|Guarded by dizzy-control-plane 0.2.0| B["AI Shield Gateway v1.3.0<br/>(PII Proxy · Deposit &amp; Treasury Guard · Antseed)"]
     H["Human Operator"] <--> C["Dizzy-the-Polymath<br/>(Local Router &amp; Approval Inbox)"]
     C <-->|Typed Receipts &amp; HITL Tokens| D["CouncilEngine<br/>(Offline AST / Policy Verifier)"]
     D -.->|Domain Verification| E["Pharmacy-Fiduciary-Commons<br/>(Rebate Accounting &amp; Merkle Proofs)"]
@@ -43,6 +44,7 @@ flowchart LR
 
 ### Selected Upstream Open-Source Work
 
+- **[`x402-foundation/x402#4941`](https://github.com/x402-foundation/x402/pull/4941)** — Listing [`@simultech369/dizzy-control-plane@0.2.0`](https://www.npmjs.com/package/@simultech369/dizzy-control-plane) in official x402 dev-tools third-party utilities *(open)*
 - **[`tenstorrent/tt-metal#65659`](https://github.com/tenstorrent/tt-metal/pull/65659)** — Discrete residual correction in Wormhole B0 & Blackhole SFPU kernels for `ttnn.rdiv` floor/trunc numerical accuracy *(open)*
 - **[`BasedHardware/omi#20045`](https://github.com/BasedHardware/omi/pull/20045)** — Safe deserialization guards for app reviews and personas to prevent production HTTP 500s *(approved)*
 - **[`supabase/supabase#48830`](https://github.com/supabase/supabase/pull/48830)** — Fixed Studio Flask ConnectSheet environment variable mismatch *(merged)*
