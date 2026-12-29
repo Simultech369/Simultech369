@@ -8,7 +8,7 @@
   <a href="https://rapidapi.com/JoshDuncan-3Tl1QLZ2t/api/ai-shield-gateway"><img src="https://img.shields.io/badge/RapidAPI-AI_Shield_Gateway-0055DA?style=flat&logo=rapidapi&logoColor=white" alt="RapidAPI Live Listing"></a>
   <a href="https://ai-shield-gateway-7zlt.onrender.com"><img src="https://img.shields.io/badge/Base_x402-Live_Mainnet-10b981?style=flat" alt="Base Mainnet x402"></a>
   <a href="https://glama.ai/mcp/servers/Simultech369/ai-shield-gateway"><img src="https://glama.ai/mcp/servers/Simultech369/ai-shield-gateway/badge" alt="AI Shield MCP on Glama"></a>
-  <a href="https://www.npmjs.com/package/@simultech369/ai-shield-mcp"><img src="https://img.shields.io/badge/npm-ai--shield--mcp_0.1.0-CB3837?style=flat&logo=npm&logoColor=white" alt="npm ai-shield-mcp"></a>
+  <a href="https://www.npmjs.com/package/@simultech369/ai-shield-mcp"><img src="https://img.shields.io/badge/npm-ai--shield--mcp_0.1.1-CB3837?style=flat&logo=npm&logoColor=white" alt="npm ai-shield-mcp"></a>
   <a href="https://www.npmjs.com/package/@simultech369/dizzy-control-plane"><img src="https://img.shields.io/badge/npm-dizzy--control--plane_0.2.0-CB3837?style=flat&logo=npm&logoColor=white" alt="npm dizzy-control-plane"></a>
   <a href="https://dev.to/simultech369/"><img src="https://img.shields.io/badge/Dev.to-Writing-0A0A0A?style=flat&logo=devdotto&logoColor=white" alt="Dev.to"></a>
   <a href="https://x.com/Simul_J"><img src="https://img.shields.io/badge/X-@Simul__J-111827?style=flat&logo=x&logoColor=white" alt="X @Simul_J"></a>
@@ -47,7 +47,7 @@ flowchart LR
 ### Selected Upstream Open-Source Work
 
 - **[`x402-foundation/community-tools#20`](https://github.com/x402-foundation/community-tools/pull/20)** — Official x402 Foundation third-party utility listing for [`@simultech369/dizzy-control-plane@0.2.0`](https://www.npmjs.com/package/@simultech369/dizzy-control-plane) (feeds `docs.x402.org`) *(merged)*
-- **[`punkpeye/awesome-mcp-servers#25446`](https://github.com/punkpeye/awesome-mcp-servers/pull/25446)** — Listing [`@simultech369/ai-shield-mcp@0.1.0`](https://www.npmjs.com/package/@simultech369/ai-shield-mcp) (`io.github.Simultech369/ai-shield-mcp` on Official MCP Registry & Glama) under Security *(open, checks passing)*
+- **[`punkpeye/awesome-mcp-servers#25446`](https://github.com/punkpeye/awesome-mcp-servers/pull/25446)** — Listing [`@simultech369/ai-shield-mcp@0.1.1`](https://www.npmjs.com/package/@simultech369/ai-shield-mcp) (`io.github.Simultech369/ai-shield-mcp` on Official MCP Registry & Glama) under Security *(open, checks passing)*
 - **[`tenstorrent/tt-metal#65659`](https://github.com/tenstorrent/tt-metal/pull/65659)** — Discrete residual correction in Wormhole B0 & Blackhole SFPU kernels for `ttnn.rdiv` floor/trunc numerical accuracy *(open)*
 - **[`BasedHardware/omi#20045`](https://github.com/BasedHardware/omi/pull/20045)** — Safe deserialization guards for app reviews and personas to prevent production HTTP 500s *(approved)*
 - **[`supabase/supabase#48830`](https://github.com/supabase/supabase/pull/48830)** — Fixed Studio Flask ConnectSheet environment variable mismatch *(merged)*
